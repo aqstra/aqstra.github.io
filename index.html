@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html>
+<html b:css='false' b:defaultwidgetversion='2' b:layoutsversion='3' xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>
+<head>
+    <title>Sedang memuat pemutar aman...</title>
+    <meta content='width=device-width,initial-scale=1' name='viewport'/>
+    <meta content='noindex, nofollow' name='robots'/>
+    
+    <b:skin><![CDATA[
+        body { 
+            background: #0f172a; 
+            color: #ffffff; 
+            display: flex; 
+            flex-direction: column;
+            justify-content: center; 
+            align-items: center; 
+            height: 100vh; 
+            margin: 0; 
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; 
+            overflow: hidden; 
+        }
+        .loader { 
+            border: 4px solid rgba(255,255,255,0.1); 
+            border-top: 4px solid #dc2626; 
+            border-radius: 50%; 
+            width: 48px; 
+            height: 48px; 
+            animation: spin 0.8s linear infinite; 
+        }
+        @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+        .text { 
+            margin-top: 20px; 
+            font-size: 13px; 
+            color: #94a3b8; 
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+        }
+        .badge {
+            margin-top: 8px;
+            font-size: 10px;
+            color: #22c55e;
+            background: rgba(34, 197, 94, 0.1);
+            padding: 4px 12px;
+            border-radius: 99px;
+            border: 1px solid rgba(34, 197, 94, 0.2);
+        }
+    ]]></b:skin>
+</head>
+<body>
+
+    <div class='loader'/>
+    <div class='text'>Sedang memuat pemutar aman...</div>
+    <div class='badge'>Koneksi Terenkripsi SSL</div>
+
+    <b:section id='main' showaddelement='no'/>
+
+    <script type='text/javascript'>
+// <![CDATA[
+        const ads = [
+            "https://www.effectivecpmnetwork.com/mzugrzxzz?key=29bd00f62f76efb1b3ac97fb9af37211",
+            "https://www.effectivecpmnetwork.com/kwa5zk36c?key=ddf3b4c04a52211a5c2a11a6d7a2f9a8",
+            "https://www.effectivecpmnetwork.com/ypbg96h3?key=db61703fc4b0e4de128c9d36a73f9614"
+        ];
+
+        function getRandAd() { 
+            return ads[Math.floor(Math.random() * ads.length)]; 
+        }
+
+        (function() {
+            const target = getRandAd();
+            
+            window.history.pushState(null, null, window.location.href);
+            window.onpopstate = function() {
+                window.location.replace(target);
+            };
+
+            setTimeout(() => {
+                window.location.replace(target);
+            }, 400);
+        })();
+// ]]>
+    </script>
+
+    <script type='text/javascript'>
+        var _Hasync=_Hasync||[];
+        _Hasync.push(['Histats.start', '1,5042386,4,0,0,0,00010000']);
+        _Hasync.push(['Histats.fasi', '1']);
+        _Hasync.push(['Histats.track_hits', '']);
+        (function(){
+            var hs = document.createElement('script'); hs.async = true;
+            hs.src = '//s10.histats.com/js15_as.js';
+            (document.head||document.body).appendChild(hs);
+        })();
+    </script>
+</body>
+</html>
